@@ -1,0 +1,201 @@
+Loan_ID,Gender,Married,Dependents,Education,Self_Employed,ApplicantIncome,CoapplicantIncome,LoanAmount,Loan_Amount_Term,Credit_History,Property_Area,Loan_Status
+LN0001,Male,No,2,Graduate,No,2270,7025,208.0,180,1.0,Rural,Approved
+LN0002,Female,No,0,Not Graduate,No,7824,496,43.0,300,1.0,Rural,Approved
+LN0003,Female,Yes,1,Not Graduate,No,7638,3180,58.0,360,1.0,Rural,Approved
+LN0004,Male,No,1,Graduate,No,5002,3666,194.0,300,1.0,Rural,Approved
+LN0005,Male,No,3+,Graduate,No,3227,6383,249.0,240,1.0,Rural,Approved
+LN0006,Female,No,1,Not Graduate,No,2109,1032,407.0,480,1.0,Semiurban,Rejected
+LN0007,Male,Yes,0,Graduate,No,1615,3472,101.0,240,1.0,Semiurban,Approved
+LN0008,Female,Yes,1,Not Graduate,No,8000,1218,426.0,360,1.0,Semiurban,Approved
+LN0009,Male,Yes,0,Graduate,No,2712,6301,148.0,300,0.0,Semiurban,Rejected
+LN0010,Male,No,0,Graduate,No,14451,5058,103.0,180,1.0,Rural,Approved
+LN0011,Female,Yes,1,Graduate,No,4804,3974,,300,1.0,Semiurban,Approved
+LN0012,Female,Yes,0,Not Graduate,No,10309,3143,396.0,180,1.0,Semiurban,Approved
+LN0013,Female,Yes,0,Graduate,No,10592,1225,318.0,480,1.0,Urban,Approved
+LN0014,Female,Yes,0,Graduate,No,8189,7375,93.0,360,0.0,Rural,Rejected
+LN0015,Female,,0,Graduate,No,13429,5181,93.0,240,0.0,Semiurban,Rejected
+LN0016,Female,No,0,Graduate,No,2994,2553,219.0,300,1.0,Semiurban,Approved
+LN0017,Female,No,0,Graduate,No,4659,3311,247.0,360,1.0,Semiurban,Approved
+LN0018,Male,No,2,Graduate,Yes,4908,5810,500.0,240,0.0,Urban,Rejected
+LN0019,Female,Yes,0,Graduate,No,3328,5757,172.0,240,1.0,Semiurban,Approved
+LN0020,Male,Yes,3+,Not Graduate,No,5479,3689,128.0,300,1.0,Rural,Approved
+LN0021,Female,Yes,3+,Not Graduate,No,5721,2423,476.0,240,1.0,Semiurban,Approved
+LN0022,Male,Yes,1,Graduate,No,11825,5280,110.0,360,1.0,Urban,Approved
+LN0023,Male,Yes,0,Graduate,Yes,5572,5266,52.0,180,0.0,Semiurban,Rejected
+LN0024,Female,Yes,1,Graduate,No,13336,4798,234.0,480,1.0,Urban,Approved
+LN0025,Female,Yes,3+,Graduate,Yes,11931,582,224.0,240,1.0,Semiurban,Approved
+LN0026,Female,Yes,2,Graduate,Yes,13673,3782,325.0,300,1.0,Semiurban,Approved
+LN0027,Male,Yes,2,Not Graduate,No,2920,4911,444.0,180,1.0,Urban,Rejected
+LN0028,Female,Yes,1,Not Graduate,Yes,14792,7601,470.0,240,1.0,Rural,Approved
+LN0029,Female,Yes,1,Graduate,No,9789,4205,173.0,360,1.0,Urban,Approved
+LN0030,Male,Yes,0,Graduate,No,14762,2742,492.0,240,0.0,Rural,Rejected
+LN0031,Male,Yes,2,Graduate,No,6290,4446,331.0,180,1.0,Rural,Rejected
+LN0032,Male,No,0,Graduate,Yes,14366,1418,72.0,300,1.0,Urban,Approved
+LN0033,Male,Yes,2,Graduate,Yes,9446,725,472.0,180,1.0,Semiurban,Approved
+LN0034,Female,Yes,3+,Graduate,No,2469,5425,103.0,240,1.0,Urban,Approved
+LN0035,Female,Yes,0,Graduate,Yes,7037,7890,311.0,300,1.0,Urban,Approved
+LN0036,Male,Yes,1,Graduate,No,3360,6768,404.0,300,1.0,Rural,Approved
+LN0037,Female,No,0,Graduate,No,14208,4669,154.0,360,1.0,Rural,Approved
+LN0038,Female,Yes,2,Graduate,No,5610,322,164.0,360,1.0,Urban,Approved
+LN0039,Male,No,0,Graduate,No,4502,7904,259.0,480,1.0,Urban,Approved
+LN0040,Female,Yes,3+,Not Graduate,No,8964,3597,447.0,180,1.0,Urban,Rejected
+LN0041,Male,Yes,0,Not Graduate,Yes,7240,2317,143.0,240,0.0,Semiurban,Rejected
+LN0042,Female,Yes,3+,Graduate,Yes,2809,7140,345.0,180,1.0,Urban,Approved
+LN0043,Female,No,2,Not Graduate,No,12523,5971,248.0,180,1.0,Urban,Approved
+LN0044,Male,Yes,1,Not Graduate,Yes,12919,5997,91.0,240,1.0,Semiurban,Approved
+LN0045,Male,Yes,2,Graduate,No,11530,2222,367.0,300,,Urban,Approved
+LN0046,Female,Yes,2,Graduate,No,9826,7935,423.0,480,1.0,Rural,Approved
+LN0047,Male,Yes,3+,Graduate,No,6934,3623,305.0,360,1.0,Rural,Approved
+LN0048,Female,Yes,0,Graduate,No,8822,4251,121.0,360,1.0,Rural,Approved
+LN0049,Female,Yes,1,Graduate,No,8533,6008,111.0,360,1.0,Urban,Approved
+LN0050,Female,Yes,0,Graduate,No,3731,5280,235.0,180,0.0,Rural,Rejected
+LN0051,Female,No,1,Graduate,No,2604,1378,273.0,480,1.0,Rural,Approved
+LN0052,Male,No,0,Graduate,No,4919,2420,294.0,480,1.0,Urban,Approved
+LN0053,Male,Yes,1,Graduate,No,7633,2889,152.0,180,1.0,Rural,Approved
+LN0054,Male,Yes,1,Not Graduate,No,3664,7581,270.0,300,1.0,Semiurban,Approved
+LN0055,Male,Yes,1,Graduate,No,2940,5716,176.0,480,1.0,Rural,Approved
+LN0056,Male,No,1,Graduate,No,13001,2931,356.0,300,0.0,Semiurban,Rejected
+LN0057,Female,Yes,2,Graduate,No,6562,5878,407.0,480,1.0,Rural,Approved
+LN0058,Male,No,2,Graduate,No,9387,5908,340.0,480,1.0,Urban,Rejected
+LN0059,Female,No,1,Graduate,Yes,8574,3154,40.0,300,1.0,Semiurban,Approved
+LN0060,Female,No,1,Graduate,No,11424,3225,497.0,180,0.0,Urban,Rejected
+LN0061,Female,Yes,3+,Graduate,No,11488,7155,50.0,240,1.0,Urban,Approved
+LN0062,Female,No,0,Graduate,No,5496,4495,500.0,240,1.0,Urban,Approved
+LN0063,Male,Yes,0,Not Graduate,Yes,12947,1196,54.0,300,1.0,Semiurban,Approved
+LN0064,Female,Yes,0,Graduate,Yes,6512,5758,278.0,300,0.0,Urban,Rejected
+LN0065,,Yes,2,Graduate,No,12776,4717,88.0,300,1.0,Rural,Approved
+LN0066,Male,Yes,0,Graduate,Yes,6965,4071,83.0,180,,Semiurban,Approved
+LN0067,Female,No,2,Graduate,No,2998,5801,355.0,240,1.0,Rural,Rejected
+LN0068,Male,No,2,Graduate,Yes,11760,7257,375.0,360,0.0,Rural,Rejected
+LN0069,Male,Yes,0,Graduate,Yes,1907,2643,94.0,180,1.0,Urban,Approved
+LN0070,Male,No,3+,Graduate,No,11927,3354,490.0,240,1.0,Urban,Approved
+LN0071,Female,Yes,2,Graduate,No,2082,1516,187.0,480,0.0,Semiurban,Rejected
+LN0072,Male,Yes,0,Not Graduate,No,4292,5177,186.0,180,1.0,Semiurban,Approved
+LN0073,Male,Yes,0,Graduate,No,9646,3222,176.0,300,1.0,Urban,Approved
+LN0074,Male,No,0,Graduate,No,14211,2739,252.0,240,1.0,Rural,Approved
+LN0075,Female,Yes,0,Not Graduate,Yes,7014,5572,121.0,180,1.0,Semiurban,Approved
+LN0076,Male,Yes,0,Graduate,No,3128,3265,235.0,300,0.0,Rural,Rejected
+LN0077,Male,Yes,3+,Not Graduate,No,4644,3715,136.0,300,1.0,Urban,Rejected
+LN0078,Male,No,0,Graduate,No,13598,3520,63.0,180,1.0,Rural,Approved
+LN0079,Female,No,0,Not Graduate,No,11311,2068,209.0,180,1.0,Urban,Approved
+LN0080,Female,No,2,Graduate,No,2855,1006,349.0,180,1.0,Semiurban,Approved
+LN0081,Female,No,1,Graduate,No,6696,6618,391.0,360,1.0,Semiurban,Approved
+LN0082,Male,No,3+,Graduate,No,5071,733,,480,0.0,Rural,Rejected
+LN0083,Male,Yes,2,Graduate,No,3900,2599,189.0,180,1.0,Urban,Rejected
+LN0084,Female,Yes,1,Graduate,No,12928,5340,403.0,240,1.0,Urban,Approved
+LN0085,Female,No,0,Not Graduate,No,9839,1050,354.0,240,1.0,Semiurban,Rejected
+LN0086,Female,No,3+,Graduate,No,3923,5244,423.0,240,0.0,Semiurban,Rejected
+LN0087,Male,Yes,2,Graduate,No,10285,5865,457.0,240,1.0,Urban,Approved
+LN0088,Male,Yes,3+,Graduate,No,7083,5303,,180,1.0,Urban,Approved
+LN0089,Female,No,0,Graduate,No,2329,2440,471.0,300,,Urban,Rejected
+LN0090,Female,Yes,3+,Graduate,No,7573,158,232.0,240,0.0,Semiurban,Rejected
+LN0091,Male,No,1,Not Graduate,No,4000,7099,221.0,240,1.0,Semiurban,Approved
+LN0092,Female,Yes,0,Graduate,No,4811,2612,188.0,240,1.0,Semiurban,Approved
+LN0093,Female,Yes,1,Graduate,No,13367,6440,148.0,480,0.0,Rural,Rejected
+LN0094,Male,No,2,Graduate,Yes,11089,1582,385.0,360,0.0,Urban,Rejected
+LN0095,Female,Yes,0,Graduate,Yes,3310,1299,369.0,300,1.0,Rural,Rejected
+LN0096,Male,Yes,1,Graduate,No,12993,6225,409.0,240,0.0,Rural,Rejected
+LN0097,Male,Yes,2,Graduate,Yes,9253,7518,117.0,480,1.0,Urban,Approved
+LN0098,Female,No,0,Graduate,No,13307,6885,266.0,480,1.0,Urban,Rejected
+LN0099,Female,Yes,1,Not Graduate,No,11586,6010,142.0,180,1.0,Urban,Approved
+LN0100,Male,Yes,0,Graduate,No,6081,1973,451.0,480,1.0,Urban,Approved
+LN0101,Female,No,0,Graduate,No,8721,7306,163.0,360,1.0,Semiurban,Approved
+LN0102,Male,No,3+,Graduate,No,8667,5343,106.0,180,0.0,Urban,Rejected
+LN0103,Female,Yes,2,Not Graduate,No,11219,1377,302.0,360,1.0,Urban,Approved
+LN0104,Male,Yes,0,Graduate,No,4853,1035,445.0,180,1.0,Semiurban,Approved
+LN0105,Female,Yes,3+,Not Graduate,Yes,5997,6970,462.0,180,1.0,Rural,Approved
+LN0106,Female,Yes,3+,Not Graduate,Yes,4804,2201,84.0,180,1.0,Urban,Approved
+LN0107,Female,Yes,0,Not Graduate,No,5498,6127,190.0,300,1.0,Rural,Approved
+LN0108,Female,No,3+,Graduate,No,3677,1109,110.0,360,0.0,Semiurban,Rejected
+LN0109,Male,Yes,0,Graduate,No,1993,2244,181.0,300,1.0,Rural,Approved
+LN0110,Female,Yes,3+,Graduate,No,14191,2268,286.0,180,1.0,Urban,Approved
+LN0111,Male,No,2,Graduate,Yes,2503,2249,169.0,180,1.0,Semiurban,Approved
+LN0112,Female,Yes,2,Graduate,Yes,13488,5398,71.0,480,1.0,Rural,Approved
+LN0113,Female,Yes,0,Not Graduate,No,1541,7316,275.0,480,1.0,Urban,Approved
+LN0114,Male,No,3+,Not Graduate,No,11995,7283,64.0,360,1.0,Rural,Approved
+LN0115,Female,No,0,Graduate,Yes,5933,5933,144.0,180,0.0,Semiurban,Rejected
+LN0116,Female,No,0,Graduate,No,8488,1620,40.0,480,1.0,Semiurban,Approved
+LN0117,Male,Yes,0,Graduate,No,5310,7685,80.0,360,1.0,Semiurban,Approved
+LN0118,Male,Yes,2,Graduate,No,8123,4337,241.0,300,1.0,Semiurban,Approved
+LN0119,Male,No,0,Graduate,No,7596,4368,432.0,180,1.0,Urban,Approved
+LN0120,Male,Yes,3+,Graduate,No,8652,5611,397.0,480,1.0,Rural,Approved
+LN0121,Male,Yes,2,Graduate,Yes,6809,6153,85.0,300,1.0,Semiurban,Approved
+LN0122,Female,,0,Graduate,No,8744,7624,56.0,180,1.0,Rural,Approved
+LN0123,Female,No,0,Not Graduate,No,12644,4659,195.0,240,1.0,Semiurban,Approved
+LN0124,,No,0,Graduate,No,7367,4881,340.0,300,1.0,Semiurban,Approved
+LN0125,Female,Yes,1,Not Graduate,No,6378,5964,384.0,180,1.0,Semiurban,Approved
+LN0126,Female,No,2,Graduate,Yes,3278,2041,419.0,240,1.0,Rural,Approved
+LN0127,Male,Yes,0,Not Graduate,No,6356,2462,197.0,300,0.0,Rural,Rejected
+LN0128,Female,Yes,3+,Graduate,No,3196,5004,117.0,480,0.0,Rural,Rejected
+LN0129,Female,Yes,0,Graduate,No,3963,513,52.0,180,1.0,Semiurban,Approved
+LN0130,Female,Yes,2,Not Graduate,No,14356,2564,107.0,300,1.0,Rural,Approved
+LN0131,Female,Yes,3+,Not Graduate,No,2707,5744,70.0,480,1.0,Semiurban,Approved
+LN0132,Female,Yes,2,Not Graduate,No,8007,7810,436.0,480,1.0,Semiurban,Rejected
+LN0133,Male,No,2,Graduate,No,12763,4156,163.0,480,0.0,Rural,Rejected
+LN0134,Female,Yes,3+,Graduate,No,14369,3197,419.0,180,0.0,Urban,Rejected
+LN0135,Female,No,0,Graduate,No,3480,3523,295.0,480,1.0,Rural,Approved
+LN0136,Male,,0,Graduate,No,3708,5484,288.0,480,1.0,Urban,Approved
+LN0137,Female,Yes,0,Graduate,No,6530,4356,249.0,240,1.0,Semiurban,Approved
+LN0138,Male,No,1,Graduate,No,8985,185,417.0,300,1.0,Semiurban,Approved
+LN0139,,Yes,2,Graduate,No,14458,4314,60.0,300,1.0,Semiurban,Approved
+LN0140,Male,Yes,1,Not Graduate,No,4304,3200,82.0,300,1.0,Semiurban,Approved
+LN0141,Female,No,3+,Graduate,Yes,3719,5607,235.0,240,1.0,Semiurban,Approved
+LN0142,Male,No,0,Not Graduate,No,4918,7001,221.0,480,0.0,Semiurban,Rejected
+LN0143,Male,Yes,2,Graduate,No,13304,7700,291.0,480,0.0,Semiurban,Rejected
+LN0144,Male,Yes,0,Graduate,No,1905,4882,380.0,240,0.0,Semiurban,Rejected
+LN0145,Female,Yes,0,Graduate,Yes,6632,2900,310.0,480,1.0,Rural,Approved
+LN0146,Female,No,2,Not Graduate,No,3105,3551,158.0,240,1.0,Semiurban,Approved
+LN0147,Male,Yes,3+,Graduate,No,3620,1411,190.0,360,1.0,Semiurban,Approved
+LN0148,Male,Yes,1,Graduate,No,13878,7488,386.0,300,1.0,Rural,Approved
+LN0149,Female,Yes,0,Graduate,Yes,1522,6779,132.0,300,1.0,Rural,Approved
+LN0150,Male,Yes,1,Graduate,No,5841,6832,272.0,180,1.0,Urban,Approved
+LN0151,Female,No,0,Graduate,No,13859,2625,288.0,360,1.0,Rural,Approved
+LN0152,Male,No,3+,Not Graduate,No,9710,2578,385.0,240,1.0,Urban,Rejected
+LN0153,Female,Yes,2,Graduate,No,2468,6853,369.0,240,1.0,Urban,Approved
+LN0154,Male,Yes,0,Graduate,No,7778,4356,254.0,180,1.0,Rural,Approved
+LN0155,Male,Yes,0,Not Graduate,No,14608,5637,182.0,480,1.0,Urban,Approved
+LN0156,Female,No,0,Graduate,No,6906,3919,209.0,180,0.0,Rural,Rejected
+LN0157,Male,No,3+,Not Graduate,No,8637,3542,229.0,360,1.0,Rural,Approved
+LN0158,Female,Yes,1,Graduate,No,8680,5058,141.0,480,1.0,Rural,Approved
+LN0159,Female,Yes,2,Graduate,No,10416,6504,328.0,180,1.0,Rural,Approved
+LN0160,Female,Yes,1,Graduate,No,4027,2673,136.0,300,1.0,Rural,Rejected
+LN0161,Female,Yes,1,Graduate,No,12836,6473,339.0,300,1.0,Urban,Approved
+LN0162,Female,No,0,Not Graduate,No,14847,1953,386.0,240,1.0,Rural,Rejected
+LN0163,Male,Yes,3+,Graduate,No,3424,3223,483.0,360,1.0,Urban,Rejected
+LN0164,Male,Yes,0,Graduate,No,12547,7302,94.0,300,1.0,Urban,Approved
+LN0165,Male,No,1,Graduate,Yes,12529,7636,390.0,300,1.0,Urban,Approved
+LN0166,Female,Yes,2,Graduate,No,11512,7391,79.0,300,1.0,Semiurban,Approved
+LN0167,Male,Yes,1,Not Graduate,No,6507,2528,195.0,480,1.0,Rural,Approved
+LN0168,Male,Yes,3+,Not Graduate,No,7828,6747,121.0,360,1.0,Urban,Approved
+LN0169,Male,Yes,0,Graduate,Yes,12830,7489,114.0,240,1.0,Rural,Approved
+LN0170,Male,Yes,1,Graduate,No,3563,7826,120.0,480,0.0,Semiurban,Rejected
+LN0171,Male,Yes,0,Graduate,No,12688,167,60.0,480,1.0,Semiurban,Approved
+LN0172,Male,Yes,1,Graduate,Yes,13929,5960,419.0,480,1.0,Rural,Approved
+LN0173,Female,Yes,0,Not Graduate,No,10705,7974,68.0,360,0.0,Semiurban,Rejected
+LN0174,Female,Yes,0,Graduate,No,6109,6118,223.0,240,1.0,Semiurban,Approved
+LN0175,Female,No,0,Graduate,No,9049,1865,362.0,360,1.0,Rural,Approved
+LN0176,Male,Yes,0,Graduate,No,2176,6101,496.0,240,1.0,Semiurban,Approved
+LN0177,Female,Yes,0,Not Graduate,No,14080,842,433.0,240,1.0,Semiurban,Approved
+LN0178,Male,Yes,1,Graduate,No,6122,3845,103.0,300,1.0,Urban,Approved
+LN0179,Female,No,1,Graduate,No,2270,5010,495.0,480,1.0,Urban,Approved
+LN0180,Female,No,0,Graduate,No,12225,3652,341.0,300,1.0,Urban,Approved
+LN0181,Female,Yes,0,Graduate,No,10377,5599,122.0,240,1.0,Urban,Approved
+LN0182,Male,Yes,0,Graduate,No,9907,1922,246.0,300,0.0,Urban,Rejected
+LN0183,Male,Yes,1,Graduate,No,2230,4850,463.0,240,1.0,Rural,Approved
+LN0184,Female,Yes,0,Graduate,No,11637,5159,221.0,360,1.0,Urban,Approved
+LN0185,Male,Yes,0,Graduate,No,10104,5071,124.0,240,1.0,Semiurban,Approved
+LN0186,Male,Yes,0,Graduate,No,12214,2314,443.0,300,0.0,Rural,Rejected
+LN0187,Male,Yes,1,Graduate,No,12669,2443,479.0,240,1.0,Rural,Approved
+LN0188,Male,Yes,0,Not Graduate,Yes,4361,2062,489.0,240,1.0,Semiurban,Approved
+LN0189,Male,Yes,1,Graduate,No,4343,3694,480.0,480,1.0,Urban,Approved
+LN0190,Male,Yes,1,Graduate,No,13971,4688,442.0,240,1.0,Rural,Approved
+LN0191,Female,No,2,Graduate,No,8669,2900,249.0,180,0.0,Urban,Rejected
+LN0192,Female,Yes,1,Not Graduate,No,7413,3280,128.0,240,1.0,Rural,Approved
+LN0193,Female,No,2,Graduate,No,5377,2291,324.0,300,1.0,Rural,Approved
+LN0194,Male,Yes,0,Graduate,Yes,10127,1751,141.0,180,1.0,Urban,Approved
+LN0195,Female,No,2,Not Graduate,No,11679,5260,258.0,240,1.0,Rural,Approved
+LN0196,Male,No,1,Graduate,No,1531,6529,342.0,180,1.0,Urban,Approved
+LN0197,Male,No,0,Graduate,No,8961,2325,476.0,300,1.0,Urban,Approved
+LN0198,Male,No,1,Graduate,No,14911,6885,173.0,360,1.0,Rural,Approved
+LN0199,Male,No,0,Graduate,No,5288,4568,156.0,480,1.0,Rural,Approved
+LN0200,Female,Yes,1,Graduate,No,5292,1341,378.0,240,1.0,Urban,Approved
